@@ -1,0 +1,24 @@
+{
+  "name": "skillswap-server",
+  "version": "1.0.0",
+  "description": "SkillSwap - Peer-to-Peer Skill Exchange Ecosystem Backend API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "verify:utils": "node utils/verifyDay1Utils.js"
+  },
+  "keywords": [
+    "skillswap",
+    "mern",
+    "express",
+    "peer-to-peer",
+    "sece"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
